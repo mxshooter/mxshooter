@@ -1,0 +1,108 @@
+name: Update merged PRs
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/workflows/merged-prs.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: merged-prs
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Collect merged pull requests
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          set -euo pipefail
+          : > prs.jsonl
+          page=1
+          while :; do
+            resp=$(gh api -X GET search/issues \
+              -f q="author:$OWNER is:pr is:merged -user:$OWNER" \
+              -f sort=updated -f order=desc -f per_page=100 -f page="$page")
+            echo "$resp" | jq -c '.items[] | {
+              title: .title,
+              url: .pull_request.html_url,
+              repo: (.repository_url | sub(".*/repos/"; "")),
+              merged: .pull_request.merged_at
+            }' >> prs.jsonl
+            total=$(echo "$resp" | jq -r '.total_count')
+            got=$(echo "$resp" | jq -r '.items | length')
+            [ "$got" -eq 0 ] && break
+            [ $((page * 100)) -ge "$total" ] && break
+            page=$((page + 1))
+          done
+          echo "TOTAL=${total:-0}" >> "$GITHUB_ENV"
+
+      - name: Update README section
+        env:
+          LIMIT: "15"
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json, os, pathlib, re
+
+          limit = int(os.environ["LIMIT"])
+          owner = os.environ["OWNER"]
+          total = int(os.environ.get("TOTAL") or 0)
+
+          rows = []
+          p = pathlib.Path("prs.jsonl")
+          if p.exists():
+              for line in p.read_text().splitlines():
+                  if line.strip():
+                      rows.append(json.loads(line))
+          rows.sort(key=lambda r: r["merged"] or "", reverse=True)
+
+          def esc(s):
+              s = s.replace("\\", "\\\\").replace("|", "\\|")
+              s = s.replace("[", "\\[").replace("]", "\\]")
+              return " ".join(s.split())
+
+          lines = [f"- [{esc(r['title'])}]({r['url']}) — `{r['repo']}`" for r in rows[:limit]]
+          if not lines:
+              lines = ["_No merged pull requests in other people's repositories yet._"]
+          elif total > len(lines):
+              search = f"https://github.com/pulls?q=is%3Apr+author%3A{owner}+is%3Amerged"
+              lines.append("")
+              lines.append(f"_Showing the latest {len(lines)} of {total} — [all PRs]({search})_")
+
+          block = f"<!-- PRS:START -->\n" + "\n".join(lines) + "\n<!-- PRS:END -->"
+          readme = pathlib.Path("README.md")
+          text = readme.read_text()
+          if "<!-- PRS:START -->" not in text:
+              raise SystemExit("markers <!-- PRS:START --> not found in README.md")
+          readme.write_text(
+              re.sub(r"<!-- PRS:START -->.*?<!-- PRS:END -->", lambda _: block, text, flags=re.S)
+          )
+          PY
+
+      - name: Commit and push
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --staged --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -m "chore: update merged PRs [skip ci]"
+          git pull --rebase --autostash origin main
+          git push origin HEAD:main
