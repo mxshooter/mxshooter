@@ -5,17 +5,34 @@
 ## Merged PRs in open source
 
 <!-- PRS:START -->
-- [Add CI: build and unit tests, make the unit tests pass](https://github.com/andstatus/todoagenda/pull/213) — `andstatus/todoagenda`
-- [Add a regression test for a direct join over a FLAT dictionary with a cast key](https://github.com/ClickHouse/ClickHouse/pull/135827) — `ClickHouse/ClickHouse`
-- [docs: describe MediaTek pskb_expand_head panic](https://github.com/nfqws/nfqws2-keenetic/pull/157) — `nfqws/nfqws2-keenetic`
-- [fix: пустой UDP_PORTS/TCP_PORTS отключает обработку протокола](https://github.com/nfqws/nfqws2-keenetic/pull/154) — `nfqws/nfqws2-keenetic`
-- [fix: перехватывать ответы после обратного NAT (INPUT/FORWARD)](https://github.com/nfqws/nfqws2-keenetic/pull/155) — `nfqws/nfqws2-keenetic`
-- [CF worker: включить cooldown упавших доменов](https://github.com/Flowseal/tg-ws-proxy/pull/1633) — `Flowseal/tg-ws-proxy`
-- [docs: note that macOS-owned menu bar items ignore spacing](https://github.com/cavaldos/Ice/pull/27) — `cavaldos/Ice`
-- [feat(files): save unsupported Telegram documents locally for the agent](https://github.com/grinev/opencode-telegram-bot/pull/295) — `grinev/opencode-telegram-bot`
-- [small ai update](https://github.com/Omn1z/tg-ws-keenetic/pull/2) — `Omn1z/tg-ws-keenetic`
-- [Update link to download in README.md](https://github.com/menubar-apps/JiraBar/pull/6) — `menubar-apps/JiraBar`
-- [Added script deleteInActiveUsersFromRoles.groovy for Jira 8](https://github.com/gonchik/cleanup-scripts/pull/1) — `gonchik/cleanup-scripts`
+**[ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)** · ⭐ 51.4k
+- [Add a regression test for a direct join over a FLAT dictionary with a cast key](https://github.com/ClickHouse/ClickHouse/pull/135827)
+
+**[Flowseal/tg-ws-proxy](https://github.com/Flowseal/tg-ws-proxy)** · ⭐ 11.8k
+- [CF worker: включить cooldown упавших доменов](https://github.com/Flowseal/tg-ws-proxy/pull/1633)
+
+**[grinev/opencode-telegram-bot](https://github.com/grinev/opencode-telegram-bot)** · ⭐ 1.4k
+- [feat(files): save unsupported Telegram documents locally for the agent](https://github.com/grinev/opencode-telegram-bot/pull/295)
+
+**[nfqws/nfqws2-keenetic](https://github.com/nfqws/nfqws2-keenetic)** · ⭐ 1.3k
+- [docs: describe MediaTek pskb_expand_head panic](https://github.com/nfqws/nfqws2-keenetic/pull/157)
+- [fix: пустой UDP_PORTS/TCP_PORTS отключает обработку протокола](https://github.com/nfqws/nfqws2-keenetic/pull/154)
+- [fix: перехватывать ответы после обратного NAT (INPUT/FORWARD)](https://github.com/nfqws/nfqws2-keenetic/pull/155)
+
+**[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 224
+- [docs: note that macOS-owned menu bar items ignore spacing](https://github.com/cavaldos/Ice/pull/27)
+
+**[andstatus/todoagenda](https://github.com/andstatus/todoagenda)** · ⭐ 179
+- [Add CI: build and unit tests, make the unit tests pass](https://github.com/andstatus/todoagenda/pull/213)
+
+**[Omn1z/tg-ws-keenetic](https://github.com/Omn1z/tg-ws-keenetic)** · ⭐ 70
+- [small ai update](https://github.com/Omn1z/tg-ws-keenetic/pull/2)
+
+**[gonchik/cleanup-scripts](https://github.com/gonchik/cleanup-scripts)** · ⭐ 47
+- [Added script deleteInActiveUsersFromRoles.groovy for Jira 8](https://github.com/gonchik/cleanup-scripts/pull/1)
+
+**[menubar-apps/JiraBar](https://github.com/menubar-apps/JiraBar)** · ⭐ 31
+- [Update link to download in README.md](https://github.com/menubar-apps/JiraBar/pull/6)
 <!-- PRS:END -->
 
 <!--

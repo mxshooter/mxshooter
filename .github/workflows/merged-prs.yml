@@ -51,14 +51,17 @@ jobs:
 
       - name: Update README section
         env:
-          LIMIT: "15"
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OWNER: ${{ github.repository_owner }}
+          MAX_PRS_PER_REPO: "5"
+          MAX_REPOS: "10"
         run: |
           set -euo pipefail
           python3 - <<'PY'
-          import json, os, pathlib, re
+          import json, os, pathlib, re, subprocess
 
-          limit = int(os.environ["LIMIT"])
+          per_repo = int(os.environ["MAX_PRS_PER_REPO"])
+          max_repos = int(os.environ["MAX_REPOS"])
           owner = os.environ["OWNER"]
           total = int(os.environ.get("TOTAL") or 0)
 
@@ -75,15 +78,62 @@ jobs:
               s = s.replace("[", "\\[").replace("]", "\\]")
               return " ".join(s.split())
 
-          lines = [f"- [{esc(r['title'])}]({r['url']}) — `{r['repo']}`" for r in rows[:limit]]
+          def stars(repo):
+              try:
+                  out = subprocess.run(
+                      ["gh", "api", f"repos/{repo}", "--jq", ".stargazers_count"],
+                      capture_output=True, text=True, check=True, timeout=30,
+                  ).stdout.strip()
+                  return int(out)
+              except Exception:
+                  return None
+
+          def fmt_stars(n):
+              if n is None:
+                  return ""
+              if n >= 1000:
+                  return f"⭐ {n / 1000:.1f}k".replace(".0k", "k")
+              return f"⭐ {n}"
+
+          groups = {}
+          for r in rows:
+              groups.setdefault(r["repo"], []).append(r)
+
+          star_map = {repo: stars(repo) for repo in groups}
+          order = sorted(
+              groups,
+              key=lambda repo: (
+                  star_map[repo] is None,
+                  -(star_map[repo] or 0),
+                  max((p["merged"] or "") for p in groups[repo]),
+              ),
+          )
+
+          lines = []
+          for repo in order[:max_repos]:
+              prs = groups[repo]
+              head = f"**[{repo}](https://github.com/{repo})**"
+              star = fmt_stars(star_map[repo])
+              if star:
+                  head += f" · {star}"
+              lines.append(head)
+              for pr in prs[:per_repo]:
+                  lines.append(f"- [{esc(pr['title'])}]({pr['url']})")
+              hidden = len(prs) - per_repo
+              if hidden > 0:
+                  lines.append(f"- _…and {hidden} more in this repo_")
+              lines.append("")
+
           if not lines:
               lines = ["_No merged pull requests in other people's repositories yet._"]
-          elif total > len(lines):
-              search = f"https://github.com/pulls?q=is%3Apr+author%3A{owner}+is%3Amerged"
+          elif len(groups) > max_repos:
+              lines.append(f"_…and {len(groups) - max_repos} more repositories_")
               lines.append("")
-              lines.append(f"_Showing the latest {len(lines)} of {total} — [all PRs]({search})_")
+          elif total > len(rows):
+              lines.append(f"_Всего PR: {total}_")
+              lines.append("")
 
-          block = f"<!-- PRS:START -->\n" + "\n".join(lines) + "\n<!-- PRS:END -->"
+          block = "<!-- PRS:START -->\n" + "\n".join(lines).rstrip() + "\n<!-- PRS:END -->"
           readme = pathlib.Path("README.md")
           text = readme.read_text()
           if "<!-- PRS:START -->" not in text:
