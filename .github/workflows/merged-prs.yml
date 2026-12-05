@@ -133,7 +133,20 @@ jobs:
               lines.append(f"_Всего PR: {total}_")
               lines.append("")
 
-          block = "<!-- PRS:START -->\n" + "\n".join(lines).rstrip() + "\n<!-- PRS:END -->"
+          body = "\n".join(lines).rstrip()
+          pr_word = "PR" if len(rows) == 1 else "PRs"
+          repo_word = "repo" if len(groups) == 1 else "repos"
+          summary = (
+              f"<b>Merged PRs in open source</b> — {len(rows)} {pr_word} in {len(groups)} {repo_word}"
+          )
+          block = (
+              "<!-- PRS:START -->\n"
+              "<details>\n"
+              f"<summary>{summary}</summary>\n\n"
+              f"{body}\n\n"
+              "</details>\n"
+              "<!-- PRS:END -->"
+          )
           readme = pathlib.Path("README.md")
           text = readme.read_text()
           if "<!-- PRS:START -->" not in text:

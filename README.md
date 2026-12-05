@@ -2,9 +2,10 @@
 
 ![Metrics](/github-metrics.svg)
 
-## Merged PRs in open source
-
 <!-- PRS:START -->
+<details>
+<summary><b>Merged PRs in open source</b> — 11 PRs in 9 repos</summary>
+
 **[ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)** · ⭐ 51.4k
 - [Add a regression test for a direct join over a FLAT dictionary with a cast key](https://github.com/ClickHouse/ClickHouse/pull/135827)
 
@@ -25,7 +26,7 @@
 **[andstatus/todoagenda](https://github.com/andstatus/todoagenda)** · ⭐ 179
 - [Add CI: build and unit tests, make the unit tests pass](https://github.com/andstatus/todoagenda/pull/213)
 
-**[Omn1z/tg-ws-keenetic](https://github.com/Omn1z/tg-ws-keenetic)** · ⭐ 70
+**[Omn1z/tg-ws-keenetic](https://github.com/Omn1z/tg-ws-keenetic)** · ⭐ 71
 - [small ai update](https://github.com/Omn1z/tg-ws-keenetic/pull/2)
 
 **[gonchik/cleanup-scripts](https://github.com/gonchik/cleanup-scripts)** · ⭐ 47
@@ -33,6 +34,8 @@
 
 **[menubar-apps/JiraBar](https://github.com/menubar-apps/JiraBar)** · ⭐ 31
 - [Update link to download in README.md](https://github.com/menubar-apps/JiraBar/pull/6)
+
+</details>
 <!-- PRS:END -->
 
 <!--
