@@ -23,7 +23,7 @@
 **[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 224
 - [docs: note that macOS-owned menu bar items ignore spacing](https://github.com/cavaldos/Ice/pull/27)
 
-**[andstatus/todoagenda](https://github.com/andstatus/todoagenda)** · ⭐ 179
+**[andstatus/todoagenda](https://github.com/andstatus/todoagenda)** · ⭐ 180
 - [Add CI: build and unit tests, make the unit tests pass](https://github.com/andstatus/todoagenda/pull/213)
 
 **[Omn1z/tg-ws-keenetic](https://github.com/Omn1z/tg-ws-keenetic)** · ⭐ 71
