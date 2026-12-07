@@ -4,7 +4,7 @@
 
 <!-- PRS:START -->
 <details>
-<summary><b>Merged PRs in open source</b> — 11 PRs in 9 repos</summary>
+<summary><b>Merged PRs in open source</b> — 13 PRs in 10 repos</summary>
 
 **[ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)** · ⭐ 51.4k
 - [Add a regression test for a direct join over a FLAT dictionary with a cast key](https://github.com/ClickHouse/ClickHouse/pull/135827)
@@ -19,6 +19,10 @@
 - [docs: describe MediaTek pskb_expand_head panic](https://github.com/nfqws/nfqws2-keenetic/pull/157)
 - [fix: пустой UDP_PORTS/TCP_PORTS отключает обработку протокола](https://github.com/nfqws/nfqws2-keenetic/pull/154)
 - [fix: перехватывать ответы после обратного NAT (INPUT/FORWARD)](https://github.com/nfqws/nfqws2-keenetic/pull/155)
+
+**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 450
+- [fix: fail BLE-bootstrapped sends when no Wi-Fi Direct offer arrives](https://github.com/kyujin-cho/Bada/pull/351)
+- [fix: never offer or adopt an upgrade to the current medium](https://github.com/kyujin-cho/Bada/pull/352)
 
 **[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 224
 - [docs: note that macOS-owned menu bar items ignore spacing](https://github.com/cavaldos/Ice/pull/27)
