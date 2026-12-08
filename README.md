@@ -27,7 +27,7 @@
 - [fix: fail BLE-bootstrapped sends when no Wi-Fi Direct offer arrives](https://github.com/kyujin-cho/Bada/pull/351)
 - [fix: never offer or adopt an upgrade to the current medium](https://github.com/kyujin-cho/Bada/pull/352)
 
-**[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 225
+**[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 226
 - [docs: note that macOS-owned menu bar items ignore spacing](https://github.com/cavaldos/Ice/pull/27)
 
 **[andstatus/todoagenda](https://github.com/andstatus/todoagenda)** · ⭐ 180
