@@ -9,7 +9,7 @@
 **[ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)** · ⭐ 51.4k
 - [Add a regression test for a direct join over a FLAT dictionary with a cast key](https://github.com/ClickHouse/ClickHouse/pull/135827)
 
-**[Flowseal/tg-ws-proxy](https://github.com/Flowseal/tg-ws-proxy)** · ⭐ 11.8k
+**[Flowseal/tg-ws-proxy](https://github.com/Flowseal/tg-ws-proxy)** · ⭐ 11.9k
 - [CF worker: включить cooldown упавших доменов](https://github.com/Flowseal/tg-ws-proxy/pull/1633)
 
 **[grinev/opencode-telegram-bot](https://github.com/grinev/opencode-telegram-bot)** · ⭐ 1.4k
@@ -20,7 +20,7 @@
 - [fix: пустой UDP_PORTS/TCP_PORTS отключает обработку протокола](https://github.com/nfqws/nfqws2-keenetic/pull/154)
 - [fix: перехватывать ответы после обратного NAT (INPUT/FORWARD)](https://github.com/nfqws/nfqws2-keenetic/pull/155)
 
-**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 450
+**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 453
 - [fix: fail BLE-bootstrapped sends when no Wi-Fi Direct offer arrives](https://github.com/kyujin-cho/Bada/pull/351)
 - [fix: never offer or adopt an upgrade to the current medium](https://github.com/kyujin-cho/Bada/pull/352)
 
