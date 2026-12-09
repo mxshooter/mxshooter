@@ -23,17 +23,17 @@
 **[terraform-provider-openstack/terraform-provider-openstack](https://github.com/terraform-provider-openstack/terraform-provider-openstack)** · ⭐ 480
 - [docs: document port replacement on mac_address change](https://github.com/terraform-provider-openstack/terraform-provider-openstack/pull/2171)
 
-**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 455
+**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 457
 - [fix: fail BLE-bootstrapped sends when no Wi-Fi Direct offer arrives](https://github.com/kyujin-cho/Bada/pull/351)
 - [fix: never offer or adopt an upgrade to the current medium](https://github.com/kyujin-cho/Bada/pull/352)
 
-**[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 226
+**[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 227
 - [docs: note that macOS-owned menu bar items ignore spacing](https://github.com/cavaldos/Ice/pull/27)
 
 **[andstatus/todoagenda](https://github.com/andstatus/todoagenda)** · ⭐ 180
 - [Add CI: build and unit tests, make the unit tests pass](https://github.com/andstatus/todoagenda/pull/213)
 
-**[Omn1z/tg-ws-keenetic](https://github.com/Omn1z/tg-ws-keenetic)** · ⭐ 71
+**[Omn1z/tg-ws-keenetic](https://github.com/Omn1z/tg-ws-keenetic)** · ⭐ 72
 - [small ai update](https://github.com/Omn1z/tg-ws-keenetic/pull/2)
 
 **[gonchik/cleanup-scripts](https://github.com/gonchik/cleanup-scripts)** · ⭐ 47
