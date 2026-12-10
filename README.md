@@ -23,7 +23,7 @@
 **[terraform-provider-openstack/terraform-provider-openstack](https://github.com/terraform-provider-openstack/terraform-provider-openstack)** · ⭐ 480
 - [docs: document port replacement on mac_address change](https://github.com/terraform-provider-openstack/terraform-provider-openstack/pull/2171)
 
-**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 457
+**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 460
 - [fix: fail BLE-bootstrapped sends when no Wi-Fi Direct offer arrives](https://github.com/kyujin-cho/Bada/pull/351)
 - [fix: never offer or adopt an upgrade to the current medium](https://github.com/kyujin-cho/Bada/pull/352)
 
