@@ -2,23 +2,6 @@
 
 ![Metrics](/github-metrics.svg)
 
-## Languages by contribution
-
-<!-- LANGS:START -->
-| Language | Share | Lines |
-|:--|--:|--:|
-| TypeScript | 43.5% | 1103 |
-| Kotlin | 13.2% | 336 |
-| Python | 11.2% | 285 |
-| Shell | 9.1% | 232 |
-| JavaScript | 8.9% | 226 |
-| SQL | 3.5% | 89 |
-| YAML | 2.9% | 74 |
-| Markdown | 2.5% | 64 |
-
-_15 merged PRs in other people's repositories · 2537 lines changed_
-<!-- LANGS:END -->
-
 <!-- PRS:START -->
 <details>
 <summary><b>Merged PRs in open source</b> — 15 PRs in 12 repos</summary>
@@ -75,3 +58,21 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<!-- LANGS:START -->
+<details>
+<summary><b>Languages by contribution</b> — 15 PRs in 12 repos · 2537 lines changed</summary>
+
+| Language | Share | Lines |
+|:--|--:|--:|
+| TypeScript | 43.5% | 1103 |
+| Kotlin | 13.2% | 336 |
+| Python | 11.2% | 285 |
+| Shell | 9.1% | 232 |
+| JavaScript | 8.9% | 226 |
+| SQL | 3.5% | 89 |
+| YAML | 2.9% | 74 |
+| Markdown | 2.5% | 64 |
+
+</details>
+<!-- LANGS:END -->

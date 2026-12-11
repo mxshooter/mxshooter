@@ -95,6 +95,8 @@ def main():
     ap.add_argument("--user", default=os.environ.get("GITHUB_USER") or "mxshooter")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--markdown", action="store_true", help="таблица для README")
+    ap.add_argument("--collapse", action="store_true",
+                    help="обернуть таблицу в <details> (свёрнутый блок для README)")
     ap.add_argument("--top", type=int, default=0, help="0 = все языки")
     ap.add_argument("--details", action="store_true", help="печать разбивки по репо")
     ap.add_argument("--exclude-own", action="store_true",
@@ -147,15 +149,28 @@ def main():
     if args.top:
         ranked = ranked[: args.top]
 
-    if args.markdown:
-        print("| Language | Share | Lines |")
-        print("|:--|--:|--:|")
+    if args.markdown or args.collapse:
+        table = ["| Language | Share | Lines |", "|:--|--:|--:|"]
         for lang, n in ranked:
             share = n / total * 100 if total else 0
-            print(f"| {lang} | {share:.1f}% | {n} |")
-        scope = "other people's repositories" if args.exclude_own else "all repositories"
-        print()
-        print(f"_{used_prs} merged PRs in {scope} · {total} lines changed_")
+            table.append(f"| {lang} | {share:.1f}% | {n} |")
+
+        repos = len(per_repo)
+        pr_word = "PR" if used_prs == 1 else "PRs"
+        repo_word = "repo" if repos == 1 else "repos"
+        summary = f"{used_prs} {pr_word} in {repos} {repo_word} · {total} lines changed"
+
+        if args.collapse:
+            print("<details>")
+            print(f"<summary><b>Languages by contribution</b> — {summary}</summary>")
+            print()
+            print("\n".join(table))
+            print()
+            print("</details>")
+        else:
+            print("\n".join(table))
+            print()
+            print(f"_{summary}_")
         return
 
     if args.json:

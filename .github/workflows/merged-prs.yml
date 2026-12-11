@@ -163,7 +163,7 @@ jobs:
           LANGS_TOP: "8"
         run: |
           set -euo pipefail
-          python3 scripts/pr-languages.py --exclude-own --markdown --top "$LANGS_TOP" > langs.md
+          python3 scripts/pr-languages.py --exclude-own --collapse --top "$LANGS_TOP" > langs.md
           python3 - <<'PY'
           import pathlib, re
           block = pathlib.Path("langs.md").read_text().strip()
