@@ -94,6 +94,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--user", default=os.environ.get("GITHUB_USER") or "mxshooter")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--markdown", action="store_true", help="таблица для README")
     ap.add_argument("--top", type=int, default=0, help="0 = все языки")
     ap.add_argument("--details", action="store_true", help="печать разбивки по репо")
     ap.add_argument("--exclude-own", action="store_true",
@@ -107,6 +108,7 @@ def main():
     lines = defaultdict(int)
     per_repo = defaultdict(lambda: defaultdict(int))
     files_seen = 0
+    used_prs = 0
 
     skipped_own = 0
     for pr in prs:
@@ -125,6 +127,7 @@ def main():
         files = []
         for page in pages if isinstance(pages, list) else [pages]:
             files.extend(page if isinstance(page, list) else [page])
+        used_prs += 1
         for f in files:
             name = f.get("filename", "")
             if any(s in name for s in SKIP) or any(p.strip("*") in name for p in GENERATED_PATHS):
@@ -144,10 +147,21 @@ def main():
     if args.top:
         ranked = ranked[: args.top]
 
+    if args.markdown:
+        print("| Language | Share | Lines |")
+        print("|:--|--:|--:|")
+        for lang, n in ranked:
+            share = n / total * 100 if total else 0
+            print(f"| {lang} | {share:.1f}% | {n} |")
+        scope = "other people's repositories" if args.exclude_own else "all repositories"
+        print()
+        print(f"_{used_prs} merged PRs in {scope} · {total} lines changed_")
+        return
+
     if args.json:
         print(json.dumps({
             "user": args.user,
-            "merged_prs": len(prs),
+            "merged_prs": used_prs,
             "files": files_seen,
             "changed_lines": total,
             "languages": [{"language": l, "lines": n, "share": round(n / total * 100, 1) if total else 0}

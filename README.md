@@ -2,6 +2,23 @@
 
 ![Metrics](/github-metrics.svg)
 
+## Languages by contribution
+
+<!-- LANGS:START -->
+| Language | Share | Lines |
+|:--|--:|--:|
+| TypeScript | 43.5% | 1103 |
+| Kotlin | 13.2% | 336 |
+| Python | 11.2% | 285 |
+| Shell | 9.1% | 232 |
+| JavaScript | 8.9% | 226 |
+| SQL | 3.5% | 89 |
+| YAML | 2.9% | 74 |
+| Markdown | 2.5% | 64 |
+
+_15 merged PRs in other people's repositories · 2537 lines changed_
+<!-- LANGS:END -->
+
 <!-- PRS:START -->
 <details>
 <summary><b>Merged PRs in open source</b> — 15 PRs in 12 repos</summary>
@@ -9,7 +26,7 @@
 **[ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)** · ⭐ 51.5k
 - [Add a regression test for a direct join over a FLAT dictionary with a cast key](https://github.com/ClickHouse/ClickHouse/pull/135827)
 
-**[Flowseal/tg-ws-proxy](https://github.com/Flowseal/tg-ws-proxy)** · ⭐ 11.9k
+**[Flowseal/tg-ws-proxy](https://github.com/Flowseal/tg-ws-proxy)** · ⭐ 12k
 - [CF worker: включить cooldown упавших доменов](https://github.com/Flowseal/tg-ws-proxy/pull/1633)
 
 **[grinev/opencode-telegram-bot](https://github.com/grinev/opencode-telegram-bot)** · ⭐ 1.4k

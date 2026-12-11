@@ -1,4 +1,4 @@
-name: Update merged PRs
+name: Update profile
 
 on:
   schedule:
@@ -153,6 +153,30 @@ jobs:
               raise SystemExit("markers <!-- PRS:START --> not found in README.md")
           readme.write_text(
               re.sub(r"<!-- PRS:START -->.*?<!-- PRS:END -->", lambda _: block, text, flags=re.S)
+          )
+          PY
+
+      - name: Update languages section
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+          LANGS_TOP: "8"
+        run: |
+          set -euo pipefail
+          python3 scripts/pr-languages.py --exclude-own --markdown --top "$LANGS_TOP" > langs.md
+          python3 - <<'PY'
+          import pathlib, re
+          block = pathlib.Path("langs.md").read_text().strip()
+          readme = pathlib.Path("README.md")
+          text = readme.read_text()
+          if "<!-- LANGS:START -->" not in text:
+              raise SystemExit("markers <!-- LANGS:START --> not found in README.md")
+          readme.write_text(
+              re.sub(
+                  r"<!-- LANGS:START -->.*?<!-- LANGS:END -->",
+                  lambda _: f"<!-- LANGS:START -->\n{block}\n<!-- LANGS:END -->",
+                  text, flags=re.S,
+              )
           )
           PY
 
