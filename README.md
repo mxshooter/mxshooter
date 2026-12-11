@@ -4,7 +4,7 @@
 
 <!-- PRS:START -->
 <details>
-<summary><b>Merged PRs in open source</b> — 14 PRs in 11 repos</summary>
+<summary><b>Merged PRs in open source</b> — 15 PRs in 12 repos</summary>
 
 **[ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)** · ⭐ 51.5k
 - [Add a regression test for a direct join over a FLAT dictionary with a cast key](https://github.com/ClickHouse/ClickHouse/pull/135827)
@@ -27,6 +27,9 @@
 - [fix: fail BLE-bootstrapped sends when no Wi-Fi Direct offer arrives](https://github.com/kyujin-cho/Bada/pull/351)
 - [fix: never offer or adopt an upgrade to the current medium](https://github.com/kyujin-cho/Bada/pull/352)
 
+**[gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch)** · ⭐ 262
+- [feat(player): group the browse destinations behind one Browse entry](https://github.com/gesellix/Bose-SoundTouch/pull/901)
+
 **[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 227
 - [docs: note that macOS-owned menu bar items ignore spacing](https://github.com/cavaldos/Ice/pull/27)
 
@@ -36,10 +39,7 @@
 **[Omn1z/tg-ws-keenetic](https://github.com/Omn1z/tg-ws-keenetic)** · ⭐ 72
 - [small ai update](https://github.com/Omn1z/tg-ws-keenetic/pull/2)
 
-**[gonchik/cleanup-scripts](https://github.com/gonchik/cleanup-scripts)** · ⭐ 47
-- [Added script deleteInActiveUsersFromRoles.groovy for Jira 8](https://github.com/gonchik/cleanup-scripts/pull/1)
-
-_…and 1 more repositories_
+_…and 2 more repositories_
 
 </details>
 <!-- PRS:END -->
