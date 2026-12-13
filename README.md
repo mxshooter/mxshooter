@@ -23,17 +23,17 @@
 **[terraform-provider-openstack/terraform-provider-openstack](https://github.com/terraform-provider-openstack/terraform-provider-openstack)** · ⭐ 480
 - [docs: document port replacement on mac_address change](https://github.com/terraform-provider-openstack/terraform-provider-openstack/pull/2171)
 
-**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 460
+**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 464
 - [fix: fail BLE-bootstrapped sends when no Wi-Fi Direct offer arrives](https://github.com/kyujin-cho/Bada/pull/351)
 - [fix: never offer or adopt an upgrade to the current medium](https://github.com/kyujin-cho/Bada/pull/352)
 
-**[gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch)** · ⭐ 263
+**[gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch)** · ⭐ 264
 - [feat(player): group the browse destinations behind one Browse entry](https://github.com/gesellix/Bose-SoundTouch/pull/901)
 
 **[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 227
 - [docs: note that macOS-owned menu bar items ignore spacing](https://github.com/cavaldos/Ice/pull/27)
 
-**[andstatus/todoagenda](https://github.com/andstatus/todoagenda)** · ⭐ 180
+**[andstatus/todoagenda](https://github.com/andstatus/todoagenda)** · ⭐ 181
 - [Add CI: build and unit tests, make the unit tests pass](https://github.com/andstatus/todoagenda/pull/213)
 
 **[Omn1z/tg-ws-keenetic](https://github.com/Omn1z/tg-ws-keenetic)** · ⭐ 72
