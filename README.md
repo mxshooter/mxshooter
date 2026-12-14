@@ -6,7 +6,7 @@
 <details>
 <summary><b>Merged PRs in open source</b> — 15 PRs in 12 repos</summary>
 
-**[ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)** · ⭐ 51.5k
+**[ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)** · ⭐ 51.6k
 - [Add a regression test for a direct join over a FLAT dictionary with a cast key](https://github.com/ClickHouse/ClickHouse/pull/135827)
 
 **[Flowseal/tg-ws-proxy](https://github.com/Flowseal/tg-ws-proxy)** · ⭐ 12k
@@ -20,14 +20,14 @@
 - [fix: пустой UDP_PORTS/TCP_PORTS отключает обработку протокола](https://github.com/nfqws/nfqws2-keenetic/pull/154)
 - [fix: перехватывать ответы после обратного NAT (INPUT/FORWARD)](https://github.com/nfqws/nfqws2-keenetic/pull/155)
 
-**[terraform-provider-openstack/terraform-provider-openstack](https://github.com/terraform-provider-openstack/terraform-provider-openstack)** · ⭐ 480
-- [docs: document port replacement on mac_address change](https://github.com/terraform-provider-openstack/terraform-provider-openstack/pull/2171)
-
-**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 464
+**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 480
 - [fix: fail BLE-bootstrapped sends when no Wi-Fi Direct offer arrives](https://github.com/kyujin-cho/Bada/pull/351)
 - [fix: never offer or adopt an upgrade to the current medium](https://github.com/kyujin-cho/Bada/pull/352)
 
-**[gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch)** · ⭐ 264
+**[terraform-provider-openstack/terraform-provider-openstack](https://github.com/terraform-provider-openstack/terraform-provider-openstack)** · ⭐ 480
+- [docs: document port replacement on mac_address change](https://github.com/terraform-provider-openstack/terraform-provider-openstack/pull/2171)
+
+**[gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch)** · ⭐ 265
 - [feat(player): group the browse destinations behind one Browse entry](https://github.com/gesellix/Bose-SoundTouch/pull/901)
 
 **[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 227
