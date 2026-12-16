@@ -20,11 +20,11 @@
 - [fix: пустой UDP_PORTS/TCP_PORTS отключает обработку протокола](https://github.com/nfqws/nfqws2-keenetic/pull/154)
 - [fix: перехватывать ответы после обратного NAT (INPUT/FORWARD)](https://github.com/nfqws/nfqws2-keenetic/pull/155)
 
-**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 481
+**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 485
 - [fix: fail BLE-bootstrapped sends when no Wi-Fi Direct offer arrives](https://github.com/kyujin-cho/Bada/pull/351)
 - [fix: never offer or adopt an upgrade to the current medium](https://github.com/kyujin-cho/Bada/pull/352)
 
-**[terraform-provider-openstack/terraform-provider-openstack](https://github.com/terraform-provider-openstack/terraform-provider-openstack)** · ⭐ 480
+**[terraform-provider-openstack/terraform-provider-openstack](https://github.com/terraform-provider-openstack/terraform-provider-openstack)** · ⭐ 481
 - [docs: document port replacement on mac_address change](https://github.com/terraform-provider-openstack/terraform-provider-openstack/pull/2171)
 
 **[gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch)** · ⭐ 266
@@ -36,7 +36,7 @@
 **[andstatus/todoagenda](https://github.com/andstatus/todoagenda)** · ⭐ 181
 - [Add CI: build and unit tests, make the unit tests pass](https://github.com/andstatus/todoagenda/pull/213)
 
-**[Omn1z/tg-ws-keenetic](https://github.com/Omn1z/tg-ws-keenetic)** · ⭐ 72
+**[Omn1z/tg-ws-keenetic](https://github.com/Omn1z/tg-ws-keenetic)** · ⭐ 73
 - [small ai update](https://github.com/Omn1z/tg-ws-keenetic/pull/2)
 
 _…and 2 more repositories_
