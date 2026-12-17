@@ -4,7 +4,7 @@
 
 <!-- PRS:START -->
 <details>
-<summary><b>Merged PRs in open source</b> — 15 PRs in 12 repos</summary>
+<summary><b>Merged PRs in open source</b> — 16 PRs in 13 repos</summary>
 
 **[ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)** · ⭐ 51.6k
 - [Add a regression test for a direct join over a FLAT dictionary with a cast key](https://github.com/ClickHouse/ClickHouse/pull/135827)
@@ -27,6 +27,9 @@
 **[terraform-provider-openstack/terraform-provider-openstack](https://github.com/terraform-provider-openstack/terraform-provider-openstack)** · ⭐ 481
 - [docs: document port replacement on mac_address change](https://github.com/terraform-provider-openstack/terraform-provider-openstack/pull/2171)
 
+**[nfqws/nfqws-keenetic-web](https://github.com/nfqws/nfqws-keenetic-web)** · ⭐ 356
+- [Сохранять порт веб-интерфейса при обновлении](https://github.com/nfqws/nfqws-keenetic-web/pull/43)
+
 **[gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch)** · ⭐ 266
 - [feat(player): group the browse destinations behind one Browse entry](https://github.com/gesellix/Bose-SoundTouch/pull/901)
 
@@ -36,10 +39,7 @@
 **[andstatus/todoagenda](https://github.com/andstatus/todoagenda)** · ⭐ 181
 - [Add CI: build and unit tests, make the unit tests pass](https://github.com/andstatus/todoagenda/pull/213)
 
-**[Omn1z/tg-ws-keenetic](https://github.com/Omn1z/tg-ws-keenetic)** · ⭐ 73
-- [small ai update](https://github.com/Omn1z/tg-ws-keenetic/pull/2)
-
-_…and 2 more repositories_
+_…and 3 more repositories_
 
 </details>
 <!-- PRS:END -->
@@ -61,18 +61,18 @@ Here are some ideas to get you started:
 
 <!-- LANGS:START -->
 <details>
-<summary><b>Languages by contribution</b> — 15 PRs in 12 repos · 2537 lines changed</summary>
+<summary><b>Languages by contribution</b> — 16 PRs in 13 repos · 2564 lines changed</summary>
 
 | Language | Share | Lines |
 |:--|--:|--:|
-| TypeScript | 43.5% | 1103 |
-| Kotlin | 13.2% | 336 |
-| Python | 11.2% | 285 |
-| Shell | 9.1% | 232 |
-| JavaScript | 8.9% | 226 |
+| TypeScript | 43.0% | 1103 |
+| Kotlin | 13.1% | 336 |
+| Python | 11.1% | 285 |
+| Shell | 9.0% | 232 |
+| JavaScript | 8.8% | 226 |
 | SQL | 3.5% | 89 |
+| Markdown | 2.9% | 75 |
 | YAML | 2.9% | 74 |
-| Markdown | 2.5% | 64 |
 
 </details>
 <!-- LANGS:END -->
