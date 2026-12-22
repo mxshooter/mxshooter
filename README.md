@@ -4,7 +4,7 @@
 
 <!-- PRS:START -->
 <details>
-<summary><b>Merged PRs in open source</b> — 16 PRs in 13 repos</summary>
+<summary><b>Merged PRs in open source</b> — 17 PRs in 13 repos</summary>
 
 **[ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)** · ⭐ 51.7k
 - [Add a regression test for a direct join over a FLAT dictionary with a cast key](https://github.com/ClickHouse/ClickHouse/pull/135827)
@@ -13,9 +13,10 @@
 - [CF worker: включить cooldown упавших доменов](https://github.com/Flowseal/tg-ws-proxy/pull/1633)
 
 **[grinev/opencode-telegram-bot](https://github.com/grinev/opencode-telegram-bot)** · ⭐ 1.4k
+- [feat(bot): add /opencode_update to run `opencode upgrade`](https://github.com/grinev/opencode-telegram-bot/pull/328)
 - [feat(files): save unsupported Telegram documents locally for the agent](https://github.com/grinev/opencode-telegram-bot/pull/295)
 
-**[nfqws/nfqws2-keenetic](https://github.com/nfqws/nfqws2-keenetic)** · ⭐ 1.3k
+**[nfqws/nfqws2-keenetic](https://github.com/nfqws/nfqws2-keenetic)** · ⭐ 1.4k
 - [docs: describe MediaTek pskb_expand_head panic](https://github.com/nfqws/nfqws2-keenetic/pull/157)
 - [fix: пустой UDP_PORTS/TCP_PORTS отключает обработку протокола](https://github.com/nfqws/nfqws2-keenetic/pull/154)
 - [fix: перехватывать ответы после обратного NAT (INPUT/FORWARD)](https://github.com/nfqws/nfqws2-keenetic/pull/155)
@@ -27,7 +28,7 @@
 **[terraform-provider-openstack/terraform-provider-openstack](https://github.com/terraform-provider-openstack/terraform-provider-openstack)** · ⭐ 482
 - [docs: document port replacement on mac_address change](https://github.com/terraform-provider-openstack/terraform-provider-openstack/pull/2171)
 
-**[nfqws/nfqws-keenetic-web](https://github.com/nfqws/nfqws-keenetic-web)** · ⭐ 358
+**[nfqws/nfqws-keenetic-web](https://github.com/nfqws/nfqws-keenetic-web)** · ⭐ 359
 - [Сохранять порт веб-интерфейса при обновлении](https://github.com/nfqws/nfqws-keenetic-web/pull/43)
 
 **[gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch)** · ⭐ 267
@@ -61,18 +62,18 @@ Here are some ideas to get you started:
 
 <!-- LANGS:START -->
 <details>
-<summary><b>Languages by contribution</b> — 16 PRs in 13 repos · 2564 lines changed</summary>
+<summary><b>Languages by contribution</b> — 17 PRs in 13 repos · 2934 lines changed</summary>
 
 | Language | Share | Lines |
 |:--|--:|--:|
-| TypeScript | 43.0% | 1103 |
-| Kotlin | 13.1% | 336 |
-| Python | 11.1% | 285 |
-| Shell | 9.0% | 232 |
-| JavaScript | 8.8% | 226 |
-| SQL | 3.5% | 89 |
-| Markdown | 2.9% | 75 |
-| YAML | 2.9% | 74 |
+| TypeScript | 50.1% | 1469 |
+| Kotlin | 11.5% | 336 |
+| Python | 9.7% | 285 |
+| Shell | 7.9% | 232 |
+| JavaScript | 7.7% | 226 |
+| SQL | 3.0% | 89 |
+| Markdown | 2.7% | 79 |
+| YAML | 2.5% | 74 |
 
 </details>
 <!-- LANGS:END -->
