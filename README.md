@@ -9,7 +9,7 @@
 **[ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)** · ⭐ 51.7k
 - [Add a regression test for a direct join over a FLAT dictionary with a cast key](https://github.com/ClickHouse/ClickHouse/pull/135827)
 
-**[Flowseal/tg-ws-proxy](https://github.com/Flowseal/tg-ws-proxy)** · ⭐ 12.1k
+**[Flowseal/tg-ws-proxy](https://github.com/Flowseal/tg-ws-proxy)** · ⭐ 12.2k
 - [CF worker: включить cooldown упавших доменов](https://github.com/Flowseal/tg-ws-proxy/pull/1633)
 
 **[grinev/opencode-telegram-bot](https://github.com/grinev/opencode-telegram-bot)** · ⭐ 1.4k
@@ -31,10 +31,10 @@
 **[nfqws/nfqws-keenetic-web](https://github.com/nfqws/nfqws-keenetic-web)** · ⭐ 359
 - [Сохранять порт веб-интерфейса при обновлении](https://github.com/nfqws/nfqws-keenetic-web/pull/43)
 
-**[gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch)** · ⭐ 267
+**[gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch)** · ⭐ 268
 - [feat(player): group the browse destinations behind one Browse entry](https://github.com/gesellix/Bose-SoundTouch/pull/901)
 
-**[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 232
+**[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 233
 - [docs: note that macOS-owned menu bar items ignore spacing](https://github.com/cavaldos/Ice/pull/27)
 
 **[andstatus/todoagenda](https://github.com/andstatus/todoagenda)** · ⭐ 181
