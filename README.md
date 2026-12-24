@@ -6,7 +6,7 @@
 <details>
 <summary><b>Merged PRs in open source</b> — 17 PRs in 13 repos</summary>
 
-**[ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)** · ⭐ 51.7k
+**[ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)** · ⭐ 51.8k
 - [Add a regression test for a direct join over a FLAT dictionary with a cast key](https://github.com/ClickHouse/ClickHouse/pull/135827)
 
 **[Flowseal/tg-ws-proxy](https://github.com/Flowseal/tg-ws-proxy)** · ⭐ 12.2k
