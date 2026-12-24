@@ -34,7 +34,7 @@
 **[gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch)** · ⭐ 268
 - [feat(player): group the browse destinations behind one Browse entry](https://github.com/gesellix/Bose-SoundTouch/pull/901)
 
-**[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 233
+**[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 234
 - [docs: note that macOS-owned menu bar items ignore spacing](https://github.com/cavaldos/Ice/pull/27)
 
 **[andstatus/todoagenda](https://github.com/andstatus/todoagenda)** · ⭐ 181
