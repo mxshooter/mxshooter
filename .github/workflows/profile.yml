@@ -198,13 +198,13 @@ jobs:
       - name: Render metrics
         uses: gh-metrics/metrics@master
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN }}
 
       - name: Render activity plugin
         uses: gh-metrics/metrics@master
         with:
           filename: metrics.plugin.activity.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.METRICS_TOKEN }}
           base: ""
           plugin_activity: yes
           plugin_activity_limit: 5
