@@ -195,19 +195,16 @@ jobs:
           git pull --rebase --autostash origin main
           git push origin HEAD:main
 
-  metrics:
-    needs: update
-    runs-on: ubuntu-latest
-    environment:
-      name: production
-    steps:
-      - uses: gh-metrics/metrics@master
+      - name: Render metrics
+        uses: gh-metrics/metrics@master
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
-      - uses: gh-metrics/metrics@master
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Render activity plugin
+        uses: gh-metrics/metrics@master
         with:
           filename: metrics.plugin.activity.svg
-          token: ${{ secrets.METRICS_TOKEN }}
+          token: ${{ secrets.GITHUB_TOKEN }}
           base: ""
           plugin_activity: yes
           plugin_activity_limit: 5
