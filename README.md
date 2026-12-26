@@ -4,7 +4,7 @@
 
 <!-- PRS:START -->
 <details>
-<summary><b>Merged PRs in open source</b> — 17 PRs in 13 repos</summary>
+<summary><b>Merged PRs in open source</b> — 18 PRs in 13 repos</summary>
 
 **[ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse)** · ⭐ 51.8k
 - [Add a regression test for a direct join over a FLAT dictionary with a cast key](https://github.com/ClickHouse/ClickHouse/pull/135827)
@@ -21,7 +21,8 @@
 - [fix: пустой UDP_PORTS/TCP_PORTS отключает обработку протокола](https://github.com/nfqws/nfqws2-keenetic/pull/154)
 - [fix: перехватывать ответы после обратного NAT (INPUT/FORWARD)](https://github.com/nfqws/nfqws2-keenetic/pull/155)
 
-**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 493
+**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 496
+- [feat: add Russian (ru) translations](https://github.com/kyujin-cho/Bada/pull/349)
 - [fix: fail BLE-bootstrapped sends when no Wi-Fi Direct offer arrives](https://github.com/kyujin-cho/Bada/pull/351)
 - [fix: never offer or adopt an upgrade to the current medium](https://github.com/kyujin-cho/Bada/pull/352)
 
@@ -62,18 +63,18 @@ Here are some ideas to get you started:
 
 <!-- LANGS:START -->
 <details>
-<summary><b>Languages by contribution</b> — 17 PRs in 13 repos · 2934 lines changed</summary>
+<summary><b>Languages by contribution</b> — 18 PRs in 13 repos · 3454 lines changed</summary>
 
 | Language | Share | Lines |
 |:--|--:|--:|
-| TypeScript | 50.1% | 1469 |
-| Kotlin | 11.5% | 336 |
-| Python | 9.7% | 285 |
-| Shell | 7.9% | 232 |
-| JavaScript | 7.7% | 226 |
-| SQL | 3.0% | 89 |
-| Markdown | 2.7% | 79 |
-| YAML | 2.5% | 74 |
+| TypeScript | 42.5% | 1469 |
+| XML | 15.1% | 520 |
+| Kotlin | 9.7% | 336 |
+| Python | 8.3% | 285 |
+| Shell | 6.7% | 232 |
+| JavaScript | 6.5% | 226 |
+| SQL | 2.6% | 89 |
+| Markdown | 2.3% | 79 |
 
 </details>
 <!-- LANGS:END -->
