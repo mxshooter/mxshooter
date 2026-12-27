@@ -21,7 +21,7 @@
 - [fix: пустой UDP_PORTS/TCP_PORTS отключает обработку протокола](https://github.com/nfqws/nfqws2-keenetic/pull/154)
 - [fix: перехватывать ответы после обратного NAT (INPUT/FORWARD)](https://github.com/nfqws/nfqws2-keenetic/pull/155)
 
-**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 497
+**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 499
 - [feat: add Russian (ru) translations](https://github.com/kyujin-cho/Bada/pull/349)
 - [fix: fail BLE-bootstrapped sends when no Wi-Fi Direct offer arrives](https://github.com/kyujin-cho/Bada/pull/351)
 - [fix: never offer or adopt an upgrade to the current medium](https://github.com/kyujin-cho/Bada/pull/352)
@@ -35,7 +35,7 @@
 **[gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch)** · ⭐ 268
 - [feat(player): group the browse destinations behind one Browse entry](https://github.com/gesellix/Bose-SoundTouch/pull/901)
 
-**[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 234
+**[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 235
 - [docs: note that macOS-owned menu bar items ignore spacing](https://github.com/cavaldos/Ice/pull/27)
 
 **[andstatus/todoagenda](https://github.com/andstatus/todoagenda)** · ⭐ 181
