@@ -21,7 +21,7 @@
 - [fix: пустой UDP_PORTS/TCP_PORTS отключает обработку протокола](https://github.com/nfqws/nfqws2-keenetic/pull/154)
 - [fix: перехватывать ответы после обратного NAT (INPUT/FORWARD)](https://github.com/nfqws/nfqws2-keenetic/pull/155)
 
-**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 499
+**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 498
 - [feat: add Russian (ru) translations](https://github.com/kyujin-cho/Bada/pull/349)
 - [fix: fail BLE-bootstrapped sends when no Wi-Fi Direct offer arrives](https://github.com/kyujin-cho/Bada/pull/351)
 - [fix: never offer or adopt an upgrade to the current medium](https://github.com/kyujin-cho/Bada/pull/352)
@@ -29,10 +29,10 @@
 **[terraform-provider-openstack/terraform-provider-openstack](https://github.com/terraform-provider-openstack/terraform-provider-openstack)** · ⭐ 482
 - [docs: document port replacement on mac_address change](https://github.com/terraform-provider-openstack/terraform-provider-openstack/pull/2171)
 
-**[nfqws/nfqws-keenetic-web](https://github.com/nfqws/nfqws-keenetic-web)** · ⭐ 361
+**[nfqws/nfqws-keenetic-web](https://github.com/nfqws/nfqws-keenetic-web)** · ⭐ 362
 - [Сохранять порт веб-интерфейса при обновлении](https://github.com/nfqws/nfqws-keenetic-web/pull/43)
 
-**[gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch)** · ⭐ 268
+**[gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch)** · ⭐ 270
 - [feat(player): group the browse destinations behind one Browse entry](https://github.com/gesellix/Bose-SoundTouch/pull/901)
 
 **[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 235
