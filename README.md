@@ -29,13 +29,13 @@
 **[terraform-provider-openstack/terraform-provider-openstack](https://github.com/terraform-provider-openstack/terraform-provider-openstack)** · ⭐ 481
 - [docs: document port replacement on mac_address change](https://github.com/terraform-provider-openstack/terraform-provider-openstack/pull/2171)
 
-**[nfqws/nfqws-keenetic-web](https://github.com/nfqws/nfqws-keenetic-web)** · ⭐ 362
+**[nfqws/nfqws-keenetic-web](https://github.com/nfqws/nfqws-keenetic-web)** · ⭐ 363
 - [Сохранять порт веб-интерфейса при обновлении](https://github.com/nfqws/nfqws-keenetic-web/pull/43)
 
 **[gesellix/Bose-SoundTouch](https://github.com/gesellix/Bose-SoundTouch)** · ⭐ 270
 - [feat(player): group the browse destinations behind one Browse entry](https://github.com/gesellix/Bose-SoundTouch/pull/901)
 
-**[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 236
+**[cavaldos/Ice](https://github.com/cavaldos/Ice)** · ⭐ 237
 - [docs: note that macOS-owned menu bar items ignore spacing](https://github.com/cavaldos/Ice/pull/27)
 
 **[andstatus/todoagenda](https://github.com/andstatus/todoagenda)** · ⭐ 181
