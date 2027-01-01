@@ -21,7 +21,7 @@
 - [fix: пустой UDP_PORTS/TCP_PORTS отключает обработку протокола](https://github.com/nfqws/nfqws2-keenetic/pull/154)
 - [fix: перехватывать ответы после обратного NAT (INPUT/FORWARD)](https://github.com/nfqws/nfqws2-keenetic/pull/155)
 
-**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 503
+**[kyujin-cho/Bada](https://github.com/kyujin-cho/Bada)** · ⭐ 504
 - [fix: enable receiving when tapping the Quick Settings tile](https://github.com/kyujin-cho/Bada/pull/367)
 - [feat: add Russian (ru) translations](https://github.com/kyujin-cho/Bada/pull/349)
 - [fix: fail BLE-bootstrapped sends when no Wi-Fi Direct offer arrives](https://github.com/kyujin-cho/Bada/pull/351)
